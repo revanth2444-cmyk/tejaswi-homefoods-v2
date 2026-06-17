@@ -1,0 +1,6 @@
+{
+  "name": "Tejaswi Home Foods",
+  "description": "Premium handcrafted home foods, traditional pickles, sweets, and snacks made with love and fresh ingredients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

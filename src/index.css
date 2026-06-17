@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-brand-orange: #f97316; /* warm vibrant orange */
+  --color-brand-orange-dark: #ea580c; /* rich burnt orange */
+  --color-brand-orange-light: #fff7ed; /* soft cream orange tint */
+  --color-brand-green: #064e3b; /* deep elegant forest green */
+  --color-brand-green-dark: #022c22; /* ultra dark green for background and text */
+  --color-brand-green-light: #f0fdf4; /* soft mint tint */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-sans);
+    background-color: #fafaf9; /* Warm stone neutral background */
+    color: var(--color-brand-green-dark);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom modern scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-orange-light);
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-orange);
+}
